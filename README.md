@@ -14,7 +14,6 @@
 - 🎓 4th-year **Artificial Intelligence Engineering** student at **Universidad Rey Juan Carlos** (Madrid)
 - 🏥 Building **NLP models for clinical text**, like predicting cancer TNM staging from medical reports
 - 🧩 Strong background in **optimization and metaheuristics** (Tabu Search, ACO, PSO, Genetic Algorithms…)
-- 🤖 Active member of the **URJC Artificial Intelligence Association**
 - 🏁 Off the keyboard: **Race Direction** team member at Spanish Motorsport Championships and **federated volleyball referee**
 
 ### 🔭 What I'm working on
